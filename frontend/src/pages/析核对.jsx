@@ -29,6 +29,9 @@ export default function 析核对() {
           <li><b>{k.权威可答}</b><span>权威可答</span></li>
           <li><b>{k.命中行}</b><span>命中行</span></li>
           <li><b>{String(k.半截脏)}</b><span>半截脏</span></li>
+          <li><b>{String(k.幂等齐)}</b><span>幂等齐</span></li>
+          <li><b>{k.幂钉 ?? "—"}</b><span>幂钉</span></li>
+          <li><b>{k.残钉 ?? "—"}</b><span>残钉</span></li>
         </ul>
       )}
     </div>

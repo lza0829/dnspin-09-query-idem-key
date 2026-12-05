@@ -47,7 +47,27 @@ def 清场归零():
 
 @api.post("/api/灌一撮问询")
 def 灌一撮问询(body: 窗体):
-    return _run(析钉栈.灌一撮问询, body.条数)
+    return _run(析钉栈.灌一撮问询, body.条数, body.现在)
+
+
+@api.post("/api/开同窗")
+def 开同窗(body: 窗体):
+    return _run(析钉栈.开同窗, body.名键, body.现在)
+
+
+@api.post("/api/撕同窗钉")
+def 撕同窗钉(body: 窗体):
+    return _run(析钉栈.撕同窗钉, body.名键, body.现在)
+
+
+@api.post("/api/幂等清残")
+def 幂等清残():
+    return _run(析钉栈.幂等清残)
+
+
+@api.get("/api/幂等拉起检查")
+def 幂等拉起检查():
+    return _run(析钉栈.幂等拉起检查)
 
 
 @api.post("/api/扫废到期")

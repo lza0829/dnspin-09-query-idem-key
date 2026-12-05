@@ -75,6 +75,16 @@ button.次 { background: transparent; color: var(--青); }
 button.珀 { background: #9a6b2f; border-color: #9a6b2f; }
 button:hover { filter: brightness(1.06); }
 .错 { color: var(--危); margin: 0.4rem 0 0.7rem; }
+.信 { color: var(--青); margin: 0.4rem 0 0.7rem; font-size: 0.85rem; word-break: break-all; }
+input {
+  font-family: inherit;
+  border: 1px solid var(--线);
+  border-radius: 7px;
+  padding: 0.45rem 0.6rem;
+  background: #fff;
+  color: var(--墨);
+}
+tr.残 td { color: var(--危); background: rgba(163,59,42,0.07); }
 table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
 th, td { border-bottom: 1px solid var(--线); padding: 0.45rem 0.4rem; text-align: left; }
 th { color: var(--青); font-weight: 700; background: rgba(15,92,90,0.06); }

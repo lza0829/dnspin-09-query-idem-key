@@ -28,9 +28,11 @@ export default function 析情屏() {
           <li><b>{g.问询}</b><span>问询</span></li>
           <li><b>{g.正活}</b><span>正格活</span></li>
           <li><b>{g.负活}</b><span>负格活</span></li>
-          <li><b>{g.命中}</b><span>命中账</span></li>
+          <li><b>{g.命中}</b><span>命中账（旁听）</span></li>
           <li><b>{g.权威开}</b><span>权威开</span></li>
           <li><b>{g.空桩}</b><span>空桩</span></li>
+          <li><b>{g.幂钉 ?? "—"}</b><span>幂钉（同问询池）</span></li>
+          <li><b>{g.残钉 ?? "—"}</b><span>残钉</span></li>
         </ul>
       )}
     </div>
